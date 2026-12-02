@@ -49,10 +49,10 @@ The broader aim is to document the process thoroughly enough that hobbyists and 
 
 | Stage | Capability |
 |---|---|
-| Alpha | Single-layer patterning at ≤ 1 µm: spin coat, expose, develop, inspect, one pattern-transfer step |
-| Beta | 500–750 nm features; two-layer alignment with measured overlay |
+| Alpha | Arbitrary feature size of 5 µm with a local alignment error of 1 µm: spin coat, expose, develop, inspect, one pattern-transfer step |
+| Beta | 1 µm (500 nm stretch goal) arbitrary feature size with a local alignment error of 500 nm (250nm stretch goal); two-layer alignment with measured overlay |
 | Device | Electrical test structures (MOS capacitor, transistor, inverter, ring oscillator) |
-| Integration | Small logic, then ARM7-class complexity (tens of thousands of transistors) |
+| Integration | Small logic, then Intel 8080/Intel 386/Pentium P54C complexity (tens of thousands of transistors) |
 
 **Known gaps between Alpha and Device level.** A working CMOS or NMOS flow additionally requires doping (diffusion or implant), pattern-transfer etching, a gate stack, contact/metal formation, overlay at roughly one-third of the minimum feature or tighter, and electrical probing. These modules are **not yet scoped** ([§4.6](#46-unscoped-modules)). A metal-gate process using PVD aluminum is the likely first path because it avoids polysilicon deposition.
 
