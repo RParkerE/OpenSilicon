@@ -13,7 +13,7 @@
 
 ## Abstract
 
-OpenSilicon develops the equipment and process knowledge required to pattern and process silicon wafers in a home laboratory. The long-term objective is an integrated circuit at roughly the ARM7 technology level, with **500 nm to 750 nm feature sizes**, fabricated entirely with open, home-built equipment.
+OpenSilicon develops the equipment and process knowledge required to pattern and process silicon wafers in a home laboratory. The long-term objective is an integrated circuit at roughly the Intel 8080/Intel 386/Pentium P54C technology level, with **500 nm to 750 nm feature sizes**, fabricated entirely with open, home-built equipment.
 
 The core technical approach is a maskless 405 nm direct-write lithography platform built around a repurposed Blu-ray optical pickup unit (OPU). OPU voice coils, a feedback/alignment photodiode, and a 3-axis stage together align the objective lens to the wafer for direct writing. A Fourier ptychographic microscopy (FPM) research track explores low-cost validation tools and techniques alongside fabrication. Supporting equipment covers spin coating, thermal oxidation, and physical vapor deposition (PVD). Designs, firmware, process recipes, and characterization data are published under GPLv3.
 
