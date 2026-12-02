@@ -1,0 +1,26 @@
+# Python / packaging
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local lab board projects & derived caches (keep user datasets out of source control)
+Proj*/
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+derived/
+bench_pack*/
+out/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prew"
+version = "2.0.0"
+description = "PCB Reverse Engineering Workbench — local-first imaging, registration, CV extraction, ERC triage, and EDA/lab publication suite."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "opencv-python>=4.9",
+    "Pillow>=10.0",
+    "networkx>=3.2",
+]
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.6"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+prew = "prew.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["prew*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
